@@ -1,0 +1,25 @@
+# Node
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.*
+
+# Logs
+logs
+*.log
+pids
+*.pid
+*.seed
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Coverage / build
+coverage
+dist
+build
